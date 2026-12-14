@@ -4,9 +4,9 @@
 import PackageDescription
 import Foundation
 
-let commonVersion : Version = "23.12.1"
-let mapGptVersion = "23.12.1"
-let mapGptChecksum = "86c777beca17253d4d046665fbbab22ffa21e6ba0e1799a0ecfbbfa3999530a9"
+let commonVersion : Version = "23.13.3"
+let mapGptVersion = "23.13.3"
+let mapGptChecksum = "81d4e39bff1d09e84e3d62131bba9200db981c6d5b060c4caed4823a9dcd992a"
 let releaseType = "releases"
 
 let package = Package(
